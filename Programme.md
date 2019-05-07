@@ -28,14 +28,7 @@
 * Semaine 22 & 23 : Projets pédago (du 2 au 15 décembre)
 * Semaine 24 : Révisions
 * Stage (du 7 janvier au 3 avril inclus)
-* Semaine 23 : 
-* Semaine 24 : 
-* Semaine 25 : 
-* Semaine 26 : 
-* Semaine 27 : 
-* Semaine 28 : 
-* Semaine 29 : 
-* Semaine 30 : 
+* 8 semaines "à la carte" pour préparer le titre pro et l'insertion professionnelle.
 
 ## Vacances
 > Semaine du 19 au 23 août    
