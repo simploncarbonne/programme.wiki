@@ -7,26 +7,25 @@
 ## Programme semaine par semaine
 * 26 juin - 9 juillet : prairie
 * 10 - 12 juillet : frameworks CSS
-* Semaine 3 : 
-* Semaine 4 : 
-* Semaine 5 : 
-* Semaine 6 : 
-* Semaine 7 : 
-* Semaine 8 : 
-* Semaine 9 : 
-* Semaine 10 : 
-* Semaine 11 : 
-* Semaine 12 : 
-* Semaine 13 : 
-* Semaine 14 : 
-* Semaine 15 : 
-* Semaine 16 : 
-* Semaine 17 : 
-* Semaine 18 : 
-* Semaine 19 : 
-* Semaine 20 : 
-* Semaine 21 : 
-* Semaine 22 : 
+* Semaine 3 : JS & jQuery
+* Semaine 4 : Flex, Grid & Fil Rouge
+* Semaine 5 : POO & JSON
+* Semaine 6 : AJAX & Formulaires
+* Semaine 7 : Node.js
+* Semaine 8 : BDD & Modélisation
+* Semaine 9 : Node.js & BDD 
+* Semaine 10 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
+* Semaine 11 & 12 : Projets pédago
+* Semaine XX : Qualité web & Opquast
+* Semaine 13 : PHP
+* Semaine 14 : PHP & POO
+* Semaine 15 : PHP & MySQL
+* Semaine 16 : Frameworks PHP
+* Semaine 17 : Laravel & Symfony
+* Semaine 18 : Wordpress
+* Semaine 19 : RefDig
+* Semaine 20 & 21 : Projets pédago
+* Semaine 22 : Révisions
 * Stage!
 * Semaine 23 : 
 * Semaine 24 : 
@@ -36,6 +35,10 @@
 * Semaine 28 : 
 * Semaine 29 : 
 * Semaine 30 : 
+
+## Vacances
+> Semaine du 19 au 23 août    
+> Du 23 décembre au 3 janvier   
 
 ## Stage 
 > Le stage se déroule du 7 janvier au 3 avril inclus    
