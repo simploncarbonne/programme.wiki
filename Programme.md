@@ -38,7 +38,7 @@
 
 ## Vacances
 > Semaine du 19 au 23 août    
-> Du 23 décembre au 3 janvier   
+> Du 24 décembre au 3 janvier   
 
 ## Stage 
 > Le stage se déroule du 7 janvier au 3 avril inclus    
