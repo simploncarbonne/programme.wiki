@@ -16,16 +16,17 @@
 * Semaine 9 : Node.js & BDD 
 * Semaine 10 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
 * Semaine 11 & 12 : Projets pédago
-* Semaine XX : Qualité web & Opquast
-* Semaine 13 : PHP
-* Semaine 14 : PHP & POO
-* Semaine 15 : PHP & MySQL
-* Semaine 16 : Frameworks PHP
-* Semaine 17 : Laravel & Symfony
-* Semaine 18 : Wordpress
-* Semaine 19 : RefDig
-* Semaine 20 & 21 : Projets pédago
-* Semaine 22 : Révisions
+* Semaine 13 : Qualité web & Opquast
+* Semaine 14 : PHP
+* Semaine 15 : PHP & POO
+* Semaine 16 : PHP & MySQL
+* Semaine 17 : Frameworks PHP
+* Semaine 18 : Laravel & Symfony
+* Semaine 19 : Wordpress
+* Semaine 20 : e-commerce
+* Semaine 21 : Growth Hacking
+* Semaine 22 & 23 : Projets pédago
+* Semaine 24 : Révisions
 * Stage!
 * Semaine 23 : 
 * Semaine 24 : 
