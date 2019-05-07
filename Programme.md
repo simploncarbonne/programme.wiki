@@ -15,7 +15,7 @@
 * Semaine 8 : BDD & Modélisation
 * Semaine 9 : Node.js & BDD 
 * Semaine 10 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
-* Semaine 11 & 12 : Projets pédago
+* Semaine 11 & 12 : Projets pédago (du 16 au 29 septembre)
 * Semaine 13 : Qualité web & Opquast
 * Semaine 14 : PHP
 * Semaine 15 : PHP & POO
@@ -24,10 +24,10 @@
 * Semaine 18 : Laravel & Symfony
 * Semaine 19 : Wordpress
 * Semaine 20 : e-commerce
-* Semaine 21 : Growth Hacking
-* Semaine 22 & 23 : Projets pédago
+* Semaine 21 : Growth Hacking + exam Opquast
+* Semaine 22 & 23 : Projets pédago (du 2 au 15 décembre)
 * Semaine 24 : Révisions
-* Stage!
+* Stage (du 7 janvier au 3 avril inclus)
 * Semaine 23 : 
 * Semaine 24 : 
 * Semaine 25 : 
