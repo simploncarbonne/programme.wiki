@@ -40,3 +40,6 @@
 > Le stage doit être trouvé au plus tard début décembre afin de pouvoir affiner le sujet de stage mais aussi préparer la convention tripartite (apprenant/Simplon/entreprise) de stage     
 > La formation reprendre ensuite le 7 avril, jusqu'au 29 mai     
 > Le passage du titre professionnel DWWM aura lieu autour du 22 juin 2020     
+
+## Les fiches mémo
+* [Bosser son anglais](https://github.com/simploncarbonne/programme/wiki/Bosser-son-anglais)
