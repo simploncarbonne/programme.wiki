@@ -43,3 +43,8 @@
 
 ## Les fiches mémo
 * [Bosser son anglais](https://github.com/simploncarbonne/programme/wiki/Bosser-son-anglais)
+* [Culture du numérique](https://github.com/simploncarbonne/programme/wiki/Culture-du-num%C3%A9rique)
+* [Méthodo projet](https://github.com/simploncarbonne/programme/wiki/M%C3%A9thodo-projet)
+* [Git](https://github.com/simploncarbonne/programme/wiki/Git)
+* [Veille techno](https://github.com/simploncarbonne/programme/wiki/Veille-techno)
+* [Guide de survie du front-end](https://github.com/simploncarbonne/programme/wiki/Guide-de-survie-du-front-end)
