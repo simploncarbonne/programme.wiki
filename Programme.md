@@ -11,22 +11,22 @@
 * Semaine 5 : Flex, Grid & Fil Rouge
 * Semaine 6 : POO & JSON
 * Semaine 7 : AJAX & Formulaires
-* Semaine 8 : Node.js
+* Semaine 8 : Evaluation front + Node.js
 * Semaine 9 : BDD & Modélisation
 * Semaine 10 : Node.js & BDD 
-* Semaine 11 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
-* Semaine 12 : Qualité web & Opquast
+* Semaine 11 : HTML/CSS/JS avancés (dont ES6)
+* Semaine 12 : Evaluation fullstack JS + Qualité web & Opquast
 * Semaine 13 & 14 : Projets pédago (du 16 au 29 septembre)
 * Semaine 15 : PHP
 * Semaine 16 : PHP & POO
 * Semaine 17 : PHP & MySQL
 * Semaine 18 : Frameworks PHP
 * Semaine 19 : Laravel & Symfony
-* Semaine 20 : Wordpress
+* Semaine 20 : Evaluation fullstack PHP + Wordpress
 * Semaine 21 : e-commerce
 * Semaine 22 : Growth Hacking + exam Opquast
 * Semaine 23 & 24 : Projets pédago (du 25 novembre au 8 décembre)
-* Semaine 25 : Révisions
+* Semaine 25 : Evaluation Refdig/DWWM + Révisions
 * Semaine 26 : Préparation du stage
 * Stage (du 7 janvier au 3 avril inclus)
 * 8 semaines "à la carte" pour préparer le titre pro et l'insertion professionnelle.
