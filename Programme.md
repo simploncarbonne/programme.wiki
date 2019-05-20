@@ -26,8 +26,8 @@
 * Semaine 21 : e-commerce
 * Semaine 22 : Growth Hacking + exam Opquast
 * Semaine 23 & 24 : Projets pédago (du 25 novembre au 8 décembre)
-* Semaine 25 : Evaluation Refdig/DWWM + Révisions
-* Semaine 26 : Préparation du stage
+* Semaine 25 : Evaluation Refdig/DWWM
+* Semaine 26 : Révisions + préparation du stage
 * Stage (du 7 janvier au 3 avril inclus)
 * 8 semaines "à la carte" pour préparer le titre pro et l'insertion professionnelle.
 
