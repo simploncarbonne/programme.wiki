@@ -7,26 +7,27 @@
 ## Programme semaine par semaine
 * 26 juin - 9 juillet : prairie
 * 10 - 12 juillet : frameworks CSS
-* Semaine 3 : JS & jQuery
-* Semaine 4 : Flex, Grid & Fil Rouge
-* Semaine 5 : POO & JSON
-* Semaine 6 : AJAX & Formulaires
-* Semaine 7 : Node.js
-* Semaine 8 : BDD & Modélisation
-* Semaine 9 : Node.js & BDD 
-* Semaine 10 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
-* Semaine 11 & 12 : Projets pédago (du 16 au 29 septembre)
-* Semaine 13 : Qualité web & Opquast
-* Semaine 14 : PHP
-* Semaine 15 : PHP & POO
-* Semaine 16 : PHP & MySQL
-* Semaine 17 : Frameworks PHP
-* Semaine 18 : Laravel & Symfony
-* Semaine 19 : Wordpress
-* Semaine 20 : e-commerce
-* Semaine 21 : Growth Hacking + exam Opquast
-* Semaine 22 & 23 : Projets pédago (du 2 au 15 décembre)
-* Semaine 24 : Révisions
+* Semaine 4 : JS & jQuery
+* Semaine 5 : Flex, Grid & Fil Rouge
+* Semaine 6 : POO & JSON
+* Semaine 7 : AJAX & Formulaires
+* Semaine 8 : Node.js
+* Semaine 9 : BDD & Modélisation
+* Semaine 10 : Node.js & BDD 
+* Semaine 11 : Point d'étape + HTML/CSS/JS avancés (dont ES6)
+* Semaine 12 : Qualité web & Opquast
+* Semaine 13 & 14 : Projets pédago (du 16 au 29 septembre)
+* Semaine 15 : PHP
+* Semaine 16 : PHP & POO
+* Semaine 17 : PHP & MySQL
+* Semaine 18 : Frameworks PHP
+* Semaine 19 : Laravel & Symfony
+* Semaine 20 : Wordpress
+* Semaine 21 : e-commerce
+* Semaine 22 : Growth Hacking + exam Opquast
+* Semaine 23 & 24 : Projets pédago (du 25 novembre au 8 décembre)
+* Semaine 25 : Révisions
+* Semaine 26 : Préparation du stage
 * Stage (du 7 janvier au 3 avril inclus)
 * 8 semaines "à la carte" pour préparer le titre pro et l'insertion professionnelle.
 
