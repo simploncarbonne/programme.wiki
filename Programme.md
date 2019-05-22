@@ -29,7 +29,13 @@
 * Semaine 25 : Evaluation Refdig/DWWM
 * Semaine 26 : Révisions + préparation du stage
 * Stage (du 7 janvier au 3 avril inclus)
-* 8 semaines "à la carte" pour préparer le titre pro et l'insertion professionnelle.
+* Semaine 42 : entretiens individuels et débrief suite au stage
+* Semaine 43 & 44 : le développement mobile en détails
+* Semaine 45 : évaluation projet perso (élaboration d'un projet perso qui servira de base pour la montée en compétences sur le reste de la formation)
+* Semaine 46 : Retour sur évaluation et mise en place d'un parcours individualisé pour mener à bien le projet perso et l'insertion pro. 
+* Semaine 47 : Retour sur la préparation de la certification DWWM
+* Semaine 48 : Oraux blancs
+* Semaine 49 : Derniers préparatifs et insertion pro.
 
 ## Vacances
 > Semaine du 19 au 23 août    
