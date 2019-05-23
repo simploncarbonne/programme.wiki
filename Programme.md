@@ -12,21 +12,21 @@
 * Semaine 6 : POO & JSON
 * Semaine 7 : AJAX & Formulaires
 * Semaine 8 : Evaluation front + Node.js
-* Semaine 9 : BDD & Modélisation
-* Semaine 10 : Node.js & BDD 
-* Semaine 11 : HTML/CSS/JS avancés (dont ES6)
-* Semaine 12 : Evaluation fullstack JS + Qualité web & Opquast
+* Semaine 9 : vacances
+* Semaine 10 : BDD & Modélisation
+* Semaine 11 : Node.js & BDD 
+* Semaine 12 : HTML/CSS/JS avancés (dont ES6)
 * Semaine 13 & 14 : Projets pédago (du 16 au 29 septembre)
-* Semaine 15 : PHP
-* Semaine 16 : PHP & POO
-* Semaine 17 : PHP & MySQL
-* Semaine 18 : Frameworks PHP
-* Semaine 19 : Laravel & Symfony
-* Semaine 20 : Evaluation fullstack PHP + Wordpress
-* Semaine 21 : e-commerce
+* Semaine 15 : Qualité web & Opquast + Evaluation fullstack JS
+* Semaine 16 : PHP
+* Semaine 17 : PHP & POO
+* Semaine 18 : PHP & MySQL
+* Semaine 19 : Frameworks PHP
+* Semaine 20 : Laravel & Symfony
+* Semaine 21 : Wordpress + Evaluation fullstack PHP
 * Semaine 22 : Growth Hacking + exam Opquast
 * Semaine 23 & 24 : Projets pédago (du 25 novembre au 8 décembre)
-* Semaine 25 : Evaluation Refdig/DWWM
+* Semaine 25 : e-commerce
 * Semaine 26 : Révisions + préparation du stage
 * Stage (du 7 janvier au 3 avril inclus)
 * Semaine 42 : entretiens individuels et débrief suite au stage
