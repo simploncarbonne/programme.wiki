@@ -58,6 +58,6 @@
 
 ## Les certifs en ligne
 Certaines certifications sont accessibles gratuitement en ligne et feront joli sur votre Linkedin/CV, en plus de vous apporter de nouvelles compétences. 
-* [MOOC de l'ANSSI - cybersécurité](https://secnumacademie.gouv.fr/)
-* [MOOC de la CNIL sur le RGPD](https://atelier-rgpd.cnil.fr/)
-* [MOOC de Google sur le marketing numérique](https://learndigital.withgoogle.com/ateliersnumeriques/course/digital-marketing)
+* [ANSSI - cybersécurité](https://secnumacademie.gouv.fr/)
+* [CNIL - RGPD](https://atelier-rgpd.cnil.fr/)
+* [Google - marketing numérique](https://learndigital.withgoogle.com/ateliersnumeriques/course/digital-marketing)
